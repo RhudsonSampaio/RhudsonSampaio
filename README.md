@@ -10,13 +10,13 @@ Trabalho com dados de ponta a ponta: engenharia, BI e modelagem preditiva. Forma
 rhudson@bh:~$ cat atuacao.txt
 ```
 
-Responsável pela área de dados da EMFAL, indústria química e farmacêutica B2B, do pipeline à decisão. Construo a infraestrutura, os modelos e as ferramentas que a operação usa todo dia.
+Sou responsável pela área de dados da EMFAL, indústria química e farmacêutica B2B. Na prática, isso quer dizer que eu construo o caminho inteiro: de onde o dado sai, como ele é organizado, o que a gente modela em cima dele e a ferramenta que a operação usa no dia a dia.
 
-- **Lakehouse Medallion** on-premises, Bronze, Silver e Gold, com mais de 1,7 milhão de registros na camada Silver e pipelines com ingestão incremental, catálogo, linhagem e testes de qualidade.
-- **Previsão de demanda probabilística** para cerca de 650 SKUs, com intervalos P10, P50 e P90, validação temporal e torneio de modelos.
-- **Otimização** com programação inteira mista aplicada ao planejamento industrial, simulando centenas de SKUs por cenário.
-- **Custeio e precificação** de cerca de 600 produtos, com metodologia auditável e simuladores usados pela área comercial.
-- **BI e aplicações internas** em Power BI e Streamlit para gestão e vendedores.
+- **Lakehouse** que eu estruturei do zero, com ingestão incremental, catálogo, linhagem e teste de qualidade. Antes, dado bom era o que alguém tinha numa planilha.
+- **Previsão de demanda** probabilística, com intervalo e não só um número seco, porque decisão de planejamento com número seco é chute com gravata.
+- **Otimização** do planejamento industrial com programação inteira mista, para testar cenário antes de comprometer a fábrica.
+- **Custeio e precificação** com metodologia que dá para auditar, e simulador que a área comercial realmente usa.
+- **BI e aplicações internas** em Power BI e Streamlit, para gestão e vendedores pararem de depender de relatório manual.
 
 <img src="./assets/htop-projetos.svg" width="100%" alt="Projetos em execução" />
 
@@ -24,13 +24,13 @@ Responsável pela área de dados da EMFAL, indústria química e farmacêutica B
 rhudson@bh:~$ cat foco.txt
 ```
 
-Meu foco é **Decision-Focused Learning**: treinar e avaliar modelos pelo resultado da decisão que eles apoiam, não só pelo erro de previsão. Na prática, isso junta machine learning, otimização e decisão sob incerteza, com aplicação em precificação, planejamento e operações industriais.
+Meu foco é **Decision-Focused Learning**. A ideia é simples de falar e difícil de fazer: avaliar o modelo pelo resultado da decisão que ele apoia, e não só pelo erro de previsão. Um modelo pode acertar muito e ainda assim levar a uma decisão ruim. É esse buraco que eu estudo, juntando machine learning, otimização e decisão sob incerteza.
 
 ```text
 rhudson@bh:~$ cat estudo.txt
 ```
 
-Graduando em Ciência de Dados e IA na PUC Minas. Meu TCC investiga predição de aceitação de cotação orientada a lucro, avaliando modelos pelo resultado da decisão, não só pelo erro de previsão. Minha área de pesquisa é aprendizado de máquina orientado à decisão, Decision-Focused Learning, dentro de modelos de auxílio à tomada de decisão sob incerteza.
+Estou me formando em Ciência de Dados e IA na PUC Minas. Meu TCC investiga predição de aceitação de cotação orientada a lucro: prever se o cliente aceita o preço e escolher o preço que maximiza o lucro esperado, avaliando o método pelo lucro e pelo arrependimento da decisão. Antes disso, fiz iniciação científica com mapas cognitivos e modelo conceitual para insegurança alimentar em municípios, usando o método CAPTO.
 
 ```text
 rhudson@bh:~$ ls stack/
