@@ -19,13 +19,10 @@ Responsável pela área de dados da EMFAL, indústria química e farmacêutica B
 - **BI e aplicações internas** em Power BI e Streamlit para gestão e vendedores.
 
 ```text
-rhudson@bh:~$ ./agora.sh
+rhudson@bh:~$ cat foco.txt
 ```
 
-- Estudando **AWS** para certificação em engenharia de dados.
-- Lendo sobre **Decision-Focused Learning** e precificação B2B.
-- Construindo o protótipo do TCC: predição orientada a lucro com dado sintético.
-- Reforçando fundamentos de engenharia de software em Python.
+Meu foco é **Decision-Focused Learning**: treinar e avaliar modelos pelo resultado da decisão que eles apoiam, não só pelo erro de previsão. Na prática, isso junta machine learning, otimização e decisão sob incerteza, com aplicação em precificação, planejamento e operações industriais.
 
 ```text
 rhudson@bh:~$ cat estudo.txt
