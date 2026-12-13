@@ -12,13 +12,13 @@ rhudson@bh:~$ cat atuacao.txt
 
 Sou responsável pela área de dados da EMFAL, indústria química e farmacêutica B2B. Desenvolvo todo o pipeline de dados, desde a extração da fonte, passando pelo ETL, tratamento, modelagem e controle de erros, até a ferramenta que a operação usa.
 
-- **Lakehouse** com ingestão incremental, catálogo, linhagem e teste de qualidade. Antes, dado bom era o que alguém tinha numa planilha.
-- **Previsão de demanda** probabilística, com intervalo e não só um número seco, porque decisão de planejamento com número seco é chute com gravata.
-- **Otimização** do planejamento industrial com programação inteira mista, para testar cenário antes de comprometer a fábrica.
-- **Custeio e precificação** com metodologia que dá para auditar, e simulador usado pela área comercial nas negociações.
+- **Lakehouse** on-premises que centraliza os dados do ERP e de outras fontes, com ingestão incremental, reconciliação, catálogo, linhagem e teste de qualidade. O ponto é parar de depender de extração isolada e planilha paralela, que é onde o dado vaza e cada área passa a ter a sua versão da verdade.
+- **Previsão de demanda** probabilística, com intervalo e não só um número seco, porque decisão de planejamento com número seco é chute com gravata. Modelos estatísticos e fundacionais comparados em backtesting temporal, com monitoramento de drift. Em homologação com o PCP.
+- **Otimização** do planejamento industrial com programação inteira mista, para testar cenário antes de comprometer a fábrica, respeitando capacidade, material e rota de produção.
+- **Custeio e precificação**: metodologia de CPV e Tarifa CIP construída com a Controladoria, que virou base para preço, margem e orçamento. Simulador usado pela área comercial nas negociações, dentro do ERP.
+- **Orçamento e cenários**: previsão de demanda ligada a dólar, Boletim Focus, IPCA e etanol, com simulador em Excel para a Diretoria testar premissa sem depender de código.
 - **BI e aplicações internas** em Power BI, Streamlit e no construtor de componentes de BI do Sankhya, para gestão e vendedores pararem de depender de relatório manual.
 - **SQL é a base de tudo**: dashboards, projetos e análises de todos os setores passam por ele, porque a área de dados sou eu. Dentro do ERP, procedures, functions e triggers fazem a engrenagem do custeio funcionar onde a operação já está.
-- **Excel**, porque na indústria ele resolve: simulador de orçamento com variáveis como dólar, expectativas do Boletim Focus, IPCA e etanol, para a Diretoria testar cenário na ferramenta que ela já domina.
 - **IA como ferramenta de trabalho**: uso agentes de IA para desenvolver, testar e auditar, com especificação minha e revisão minha. A responsabilidade pelo método e pelo resultado continua sendo minha.
 
 <img src="./assets/htop-projetos.svg" width="100%" alt="Projetos em execução" />
