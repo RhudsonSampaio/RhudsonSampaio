@@ -10,9 +10,9 @@ Trabalho com dados de ponta a ponta: engenharia, BI e modelagem preditiva. Forma
 rhudson@bh:~$ cat atuacao.txt
 ```
 
-Sou responsável pela área de dados da EMFAL, indústria química e farmacêutica B2B. Na prática, isso quer dizer que eu construo o caminho inteiro: de onde o dado sai, como ele é organizado, o que a gente modela em cima dele e a ferramenta que a operação usa no dia a dia.
+Sou responsável pela área de dados da EMFAL, indústria química e farmacêutica B2B. Desenvolvo todo o pipeline de dados, desde a extração da fonte, passando pelo ETL, tratamento, modelagem e controle de erros, até a ferramenta que a operação usa.
 
-- **Lakehouse** que estruturei para a empresa, com ingestão incremental, catálogo, linhagem e teste de qualidade. Antes, dado bom era o que alguém tinha numa planilha.
+- **Lakehouse** com ingestão incremental, catálogo, linhagem e teste de qualidade. Antes, dado bom era o que alguém tinha numa planilha.
 - **Previsão de demanda** probabilística, com intervalo e não só um número seco, porque decisão de planejamento com número seco é chute com gravata.
 - **Otimização** do planejamento industrial com programação inteira mista, para testar cenário antes de comprometer a fábrica.
 - **Custeio e precificação** com metodologia que dá para auditar, e simulador usado pela área comercial nas negociações.
