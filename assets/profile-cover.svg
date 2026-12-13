@@ -7,6 +7,5 @@
   <text x="52" y="118" font-family="monospace" font-size="30" fill="#33ff66">rhudson@bh:~$ whoami</text>
   <text x="52" y="172" font-family="monospace" font-size="44" font-weight="bold" fill="#e8e8e8">RHUDSON SAMPAIO</text>
   <text x="52" y="216" font-family="monospace" font-size="24" fill="#c39a48">dados de ponta a ponta · ML · otimização para decisão</text>
-  <polyline points="760,240 840,190 900,205 980,140 1040,155 1130,90" fill="none" stroke="#33ff66" stroke-width="3"/>
-  <circle cx="1130" cy="90" r="7" fill="#c39a48"/>
+  <text x="52" y="252" font-family="monospace" font-size="20" fill="#33ff66">█</text>
 </svg>
