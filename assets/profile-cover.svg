@@ -1,11 +1,20 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300">
+  <defs>
+    <pattern id="scan" width="4" height="4" patternUnits="userSpaceOnUse">
+      <rect width="4" height="2" fill="#000000" opacity="0.25"/>
+    </pattern>
+  </defs>
   <rect width="1200" height="300" fill="#0a0f0a"/>
   <rect x="24" y="24" width="1152" height="252" fill="none" stroke="#1f3d1f" stroke-width="2"/>
-  <circle cx="52" cy="52" r="7" fill="#c39a48"/>
-  <circle cx="80" cy="52" r="7" fill="#2e7d32"/>
-  <circle cx="108" cy="52" r="7" fill="#3a3a3a"/>
+  <rect x="24" y="24" width="1152" height="36" fill="#0f1a0f"/>
+  <circle cx="52" cy="42" r="7" fill="#c39a48"/>
+  <circle cx="80" cy="42" r="7" fill="#2e7d32"/>
+  <circle cx="108" cy="42" r="7" fill="#3a3a3a"/>
+  <text x="132" y="49" font-family="monospace" font-size="18" fill="#5a7a5a">rhudson@bh: ~/perfil</text>
   <text x="52" y="118" font-family="monospace" font-size="30" fill="#33ff66">rhudson@bh:~$ whoami</text>
   <text x="52" y="172" font-family="monospace" font-size="44" font-weight="bold" fill="#e8e8e8">RHUDSON SAMPAIO</text>
   <text x="52" y="216" font-family="monospace" font-size="24" fill="#c39a48">dados de ponta a ponta · ML · otimização para decisão</text>
-  <text x="52" y="252" font-family="monospace" font-size="20" fill="#33ff66">█</text>
+  <text x="52" y="254" font-family="monospace" font-size="20" fill="#33ff66">rhudson@bh:~$ █</text>
+  <text x="980" y="254" font-family="monospace" font-size="16" fill="#2e5a2e">v2.0 · BH/MG</text>
+  <rect width="1200" height="300" fill="url(#scan)"/>
 </svg>
