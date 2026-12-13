@@ -17,7 +17,9 @@ Sou responsável pela área de dados da EMFAL, indústria química e farmacêuti
 - **Otimização** do planejamento industrial com programação inteira mista, para testar cenário antes de comprometer a fábrica.
 - **Custeio e precificação** com metodologia que dá para auditar, e simulador que a área comercial realmente usa.
 - **BI e aplicações internas** em Power BI, Streamlit e no construtor de componentes de BI do Sankhya, para gestão e vendedores pararem de depender de relatório manual.
-- **SQL avançado dentro do ERP**: procedures, functions e triggers que fazem a engrenagem do custeio funcionar onde a operação já está, sem depender de sistema paralelo.
+- **SQL é a base de tudo**: dashboards, projetos e análises de todos os setores passam por ele, porque a área de dados sou eu. Dentro do ERP, procedures, functions e triggers fazem a engrenagem do custeio funcionar onde a operação já está.
+- **Excel quando é a ferramenta certa**: simulador de orçamento com variáveis como dólar, expectativas do Boletim Focus, IPCA e etanol, para a Diretoria testar cenário sem depender de código.
+- **IA como ferramenta de trabalho**: uso agentes de IA para desenvolver, testar e auditar, com especificação minha e revisão minha. A responsabilidade pelo método e pelo resultado continua sendo minha.
 
 <img src="./assets/htop-projetos.svg" width="100%" alt="Projetos em execução" />
 
