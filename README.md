@@ -1,4 +1,4 @@
-<img src="./assets/profile-cover.svg" width="100%" alt="Rhudson Sampaio" />
+<img src="./assets/profile-cover-v2.svg" width="100%" alt="Rhudson Sampaio" />
 
 ```text
 rhudson@bh:~$ whoami
