@@ -1,24 +1,41 @@
-<img src="./assets/profile-cover.svg" width="100%" alt="Abstract time-series profile cover" />
+<img src="./assets/profile-cover.svg" width="100%" alt="Rhudson Sampaio" />
 
-**Analista de Dados | Business Intelligence | Engenharia de Dados**
+```text
+rhudson@bh:~$ whoami
+```
 
-## Atuação
+Trabalho com dados de ponta a ponta: engenharia, BI e modelagem preditiva. Formação em Ciência de Dados e IA, com foco em machine learning e otimização para decisão.
 
-Atuo com análise de dados e Business Intelligence na indústria farmacêutica, com interface direta entre sistemas corporativos, regras de negócio e indicadores gerenciais.
+```text
+rhudson@bh:~$ cat atuacao.txt
+```
 
-Minha atuação envolve dados de ERP, modelagem de indicadores, validação de bases, construção de dashboards, análises financeiras e estruturação de informações para apoiar decisões de negócio.
+Responsável pela área de dados da EMFAL, indústria química e farmacêutica B2B, do pipeline à decisão. Construo a infraestrutura, os modelos e as ferramentas que a operação usa todo dia.
 
-Também venho ampliando minha base técnica em engenharia de dados, principalmente em organização, integração, qualidade e disponibilidade da informação.
+- **Lakehouse Medallion** on-premises, Bronze, Silver e Gold, com mais de 1,7 milhão de registros na camada Silver e pipelines com ingestão incremental, catálogo, linhagem e testes de qualidade.
+- **Previsão de demanda probabilística** para cerca de 650 SKUs, com intervalos P10, P50 e P90, validação temporal e torneio de modelos.
+- **Otimização** com programação inteira mista aplicada ao planejamento industrial, simulando centenas de SKUs por cenário.
+- **Custeio e precificação** de cerca de 600 produtos, com metodologia auditável e simuladores usados pela área comercial.
+- **BI e aplicações internas** em Power BI e Streamlit para gestão e vendedores.
 
-## Em estudo
+```text
+rhudson@bh:~$ cat estudo.txt
+```
 
-Graduando em Ciência de Dados e Inteligência Artificial, com interesse em análise de dados, Graph Neural Networks, Teoria dos Grafos, modelagem e arquitetura de dados.
+Graduando em Ciência de Dados e IA na PUC Minas. Meu TCC investiga predição de aceitação de cotação orientada a lucro, avaliando modelos pelo resultado da decisão, não só pelo erro de previsão. Minha área de pesquisa é aprendizado de máquina orientado à decisão, Decision-Focused Learning, dentro de modelos de auxílio à tomada de decisão sob incerteza.
 
-## Stack
+```text
+rhudson@bh:~$ ls stack/
+```
 
-SQL · Python · Power BI · Excel · Sankhya ERP
-DuckDB · PostgreSQL · Azure · Docker · Debian Linux · Git
+Python · SQL · PostgreSQL · DuckDB · Parquet
+Pandas · Scikit-learn · Power BI · Streamlit
+Docker · Linux · Git · n8n · ERP Sankhya
 
-## Contato
+```text
+rhudson@bh:~$ cat contato.txt
+```
 
+Belo Horizonte, MG
 LinkedIn: https://www.linkedin.com/in/rhudson-sampaio
+Lattes: https://lattes.cnpq.br/5699985926765130
