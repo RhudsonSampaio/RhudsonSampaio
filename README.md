@@ -13,9 +13,9 @@ rhudson@bh:~$ cat atuacao.txt
 Sou responsável pela área de dados da EMFAL, indústria química e farmacêutica B2B. Desenvolvo todo o pipeline de dados, desde a extração da fonte, passando pelo ETL, tratamento, modelagem e controle de erros, até a ferramenta que a operação usa.
 
 - **Custeio e precificação** é o centro do meu trabalho. Passei meses entendendo como o custo se forma na fábrica: fiz engenharia reversa de como o ERP calculava custo, revisei as fórmulas do custo direto e modelei o custo indireto por direcionadores diferentes, porque despesa que acompanha volume não se apropria igual a despesa que acompanha lote ou mão de obra. Metodologia de CPV e Tarifa CIP construída com a Controladoria, com saneamento das despesas para não contar custo duas vezes, conciliação e painel de auditoria para cada componente poder ser questionado. Virou base para preço, margem e orçamento.
-- **Precificação** refeita em cima desse custo: preço formado pelos encargos sobre a venda, não por markup solto, com simulador dentro do ERP, histórico do cliente na tela e análise inversa de margem. A vendedora enxerga custo real, histórico e consequência da negociação antes de fechar. Também treinei a equipe comercial na diferença entre markup e margem, porque ferramenta sem entendimento vira enfeite.
+- **Precificação** refeita em cima desse custo: preço formado pelos encargos sobre a venda, não por markup solto, com simulador dentro do ERP, histórico do cliente na tela e análise inversa de margem. A vendedora enxerga custo real, histórico e consequência da negociação antes de fechar. Também treinei a equipe comercial na diferença entre markup e margem e no uso do simulador.
 - **Lakehouse** on-premises que centraliza os dados do ERP e de outras fontes para rodar aplicação em cima: forecast, planejamento, orçamento e estudo de preço. Ingestão incremental, reconciliação, catálogo, linhagem e teste de qualidade, para parar de depender de extração isolada e planilha paralela.
-- **Previsão de demanda** probabilística, com intervalo e não só um número seco, porque decisão de planejamento com número seco é chute com gravata. Modelos estatísticos e fundacionais comparados em backtesting temporal, com monitoramento de drift. Em homologação com o PCP.
+- **Previsão de demanda** probabilística, com intervalo e não só um número seco. Modelos estatísticos e fundacionais comparados em backtesting temporal, com monitoramento de drift. Em homologação com o PCP.
 - **Otimização** do planejamento industrial com programação inteira mista: a previsão entra, a proposta de produção sai respeitando capacidade, material e rota. Prever e depois otimizar, que é o desenho que estudo no TCC.
 - **Orçamento e cenários**: previsão de demanda ligada a dólar, Boletim Focus, IPCA e etanol, com simulador em Excel para a Diretoria testar premissa sem depender de código.
 - **BI e aplicações internas** em Power BI, Streamlit e no construtor de componentes de BI do Sankhya, para gestão e vendedores pararem de depender de relatório manual.
@@ -28,7 +28,7 @@ Sou responsável pela área de dados da EMFAL, indústria química e farmacêuti
 rhudson@bh:~$ cat foco.txt
 ```
 
-Meu foco é **Decision-Focused Learning**. A ideia é simples de falar e difícil de fazer: avaliar o modelo pelo resultado da decisão que ele apoia, e não só pelo erro de previsão. Um modelo pode acertar muito e ainda assim levar a uma decisão ruim. É esse buraco que eu estudo, juntando machine learning, otimização e decisão sob incerteza. A precificação por probabilidade de aceitação, que é meu TCC, nasce direto do trabalho com custo e preço na indústria.
+Meu foco é **Decision-Focused Learning**. Avaliar o modelo pelo resultado da decisão que ele apoia, e não só pelo erro de previsão. Junto machine learning, otimização e decisão sob incerteza. A precificação por probabilidade de aceitação, que é meu TCC, nasce direto do trabalho com custo e preço na indústria.
 
 ```text
 rhudson@bh:~$ cat estudo.txt
