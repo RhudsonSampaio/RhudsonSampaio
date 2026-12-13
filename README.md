@@ -19,6 +19,15 @@ Responsável pela área de dados da EMFAL, indústria química e farmacêutica B
 - **BI e aplicações internas** em Power BI e Streamlit para gestão e vendedores.
 
 ```text
+rhudson@bh:~$ ./agora.sh
+```
+
+- Estudando **AWS** para certificação em engenharia de dados.
+- Lendo sobre **Decision-Focused Learning** e precificação B2B.
+- Construindo o protótipo do TCC: predição orientada a lucro com dado sintético.
+- Reforçando fundamentos de engenharia de software em Python.
+
+```text
 rhudson@bh:~$ cat estudo.txt
 ```
 
@@ -28,14 +37,16 @@ Graduando em Ciência de Dados e IA na PUC Minas. Meu TCC investiga predição d
 rhudson@bh:~$ ls stack/
 ```
 
-Python · SQL · PostgreSQL · DuckDB · Parquet
-Pandas · Scikit-learn · Power BI · Streamlit
-Docker · Linux · Git · n8n · ERP Sankhya
+`Python` `SQL` `PostgreSQL` `DuckDB` `Parquet` `Pandas` `Scikit-learn`
+
+`Power BI` `Streamlit` `Docker` `Linux` `Git` `n8n` `ERP Sankhya`
 
 ```text
 rhudson@bh:~$ cat contato.txt
 ```
 
 Belo Horizonte, MG
+
 LinkedIn: https://www.linkedin.com/in/rhudson-sampaio
+
 Lattes: https://lattes.cnpq.br/5699985926765130
