@@ -16,7 +16,8 @@ Sou responsável pela área de dados da EMFAL, indústria química e farmacêuti
 - **Previsão de demanda** probabilística, com intervalo e não só um número seco, porque decisão de planejamento com número seco é chute com gravata.
 - **Otimização** do planejamento industrial com programação inteira mista, para testar cenário antes de comprometer a fábrica.
 - **Custeio e precificação** com metodologia que dá para auditar, e simulador que a área comercial realmente usa.
-- **BI e aplicações internas** em Power BI e Streamlit, para gestão e vendedores pararem de depender de relatório manual.
+- **BI e aplicações internas** em Power BI, Streamlit e no construtor de componentes de BI do Sankhya, para gestão e vendedores pararem de depender de relatório manual.
+- **SQL avançado dentro do ERP**: procedures, functions e triggers que fazem a engrenagem do custeio funcionar onde a operação já está, sem depender de sistema paralelo.
 
 <img src="./assets/htop-projetos.svg" width="100%" alt="Projetos em execução" />
 
