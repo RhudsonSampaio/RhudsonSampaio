@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="420" viewBox="0 0 1200 420">
+  <rect width="1200" height="420" fill="#0a0f0a"/>
+  <rect x="24" y="24" width="1152" height="372" fill="none" stroke="#1f3d1f" stroke-width="2"/>
+  <rect x="24" y="24" width="1152" height="36" fill="#0f1a0f"/>
+  <circle cx="52" cy="42" r="7" fill="#c39a48"/><circle cx="80" cy="42" r="7" fill="#2e7d32"/><circle cx="108" cy="42" r="7" fill="#3a3a3a"/>
+  <text x="132" y="49" font-family="monospace" font-size="18" fill="#5a7a5a">rhudson@bh: htop projetos</text>
+  <text x="52" y="96" font-family="monospace" font-size="20" fill="#c39a48">PID    PROCESSO                              STATUS     ORIGEM</text>
+  <g font-family="monospace" font-size="20" fill="#e8e8e8">
+    <text x="52" y="134">101    lakehouse-medallion                   </text><text x="760" y="134" fill="#33ff66">rodando</text><text x="920" y="134" fill="#9a9a9a">EMFAL</text>
+    <text x="52" y="168">102    forecasting-probabilistico            </text><text x="760" y="168" fill="#33ff66">rodando</text><text x="920" y="168" fill="#9a9a9a">EMFAL</text>
+    <text x="52" y="202">103    otimizacao-milp                       </text><text x="760" y="202" fill="#33ff66">rodando</text><text x="920" y="202" fill="#9a9a9a">EMFAL</text>
+    <text x="52" y="236">104    custeio-precificacao                  </text><text x="760" y="236" fill="#33ff66">rodando</text><text x="920" y="236" fill="#9a9a9a">EMFAL</text>
+    <text x="52" y="270">201    tcc-predicao-orientada-a-lucro        </text><text x="760" y="270" fill="#c39a48">em curso</text><text x="920" y="270" fill="#9a9a9a">PUC Minas</text>
+    <text x="52" y="304">202    ic-inseguranca-alimentar-capto        </text><text x="760" y="304" fill="#9a9a9a">concluído</text><text x="920" y="304" fill="#9a9a9a">PUC Minas</text>
+    <text x="52" y="338">203    deteccao-armas-cnn-ods16              </text><text x="760" y="338" fill="#9a9a9a">concluído</text><text x="920" y="338" fill="#9a9a9a">PUC Minas</text>
+  </g>
+  <text x="52" y="380" font-family="monospace" font-size="18" fill="#33ff66">7 processos · 0 zumbis · uptime: desde 2024</text>
+</svg>
