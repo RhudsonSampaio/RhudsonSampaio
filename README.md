@@ -18,6 +18,8 @@ Responsável pela área de dados da EMFAL, indústria química e farmacêutica B
 - **Custeio e precificação** de cerca de 600 produtos, com metodologia auditável e simuladores usados pela área comercial.
 - **BI e aplicações internas** em Power BI e Streamlit para gestão e vendedores.
 
+<img src="./assets/htop-projetos.svg" width="100%" alt="Projetos em execução" />
+
 ```text
 rhudson@bh:~$ cat foco.txt
 ```
