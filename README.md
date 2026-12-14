@@ -53,3 +53,5 @@ Belo Horizonte, MG
 LinkedIn: https://www.linkedin.com/in/rhudson-sampaio
 
 Lattes: https://lattes.cnpq.br/5699985926765130
+
+<img src="./assets/vim-status.svg" width="100%" alt="Barra de status do Vim" />
