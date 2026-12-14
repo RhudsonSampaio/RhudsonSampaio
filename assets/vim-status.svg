@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="48" viewBox="0 0 1200 48">
+  <rect width="1200" height="48" fill="#0f1a0f"/>
+  <rect width="150" height="48" fill="#2e7d32"/>
+  <text x="18" y="31" font-family="monospace" font-size="20" font-weight="bold" fill="#0a0f0a">NORMAL</text>
+  <text x="170" y="31" font-family="monospace" font-size="20" fill="#e8e8e8">readme.md</text>
+  <text x="330" y="31" font-family="monospace" font-size="20" fill="#5a7a5a">utf-8 · markdown</text>
+  <text x="980" y="31" font-family="monospace" font-size="20" fill="#c39a48">bh/mg</text>
+  <text x="1090" y="31" font-family="monospace" font-size="20" fill="#33ff66">100%</text>
+</svg>
